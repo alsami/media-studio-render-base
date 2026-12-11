@@ -59,11 +59,12 @@ pip      tqdm                     4.70.1
 pip      truststore               0.10.5
 pip      typing-extensions        4.16.0
 # yt-dlp as the skills install it ("yt-dlp[default]", python3 -m yt_dlp), at the versions of its own "pin"
-# and "pin-deno" extras; deno is the JavaScript runtime the downloads rely on (yt-dlp's default).
+# and "pin-deno" extras, except deno, which is one release past "pin-deno" (2.9.8) and satisfies the
+# "deno" extra (>=2.9.8); deno is the JavaScript runtime the downloads rely on (yt-dlp's default).
 # A YouTube change means raising yt-dlp here and a new image (the owner's choice, 2026-11-13).
 pip      yt-dlp                   2026.12.6
 pip      yt-dlp-ejs               0.9.0
-pip      deno                     2.9.8
+pip      deno                     2.9.9
 pip      brotli                   1.2.1
 pip      certifi                  2026.10.23
 pip      charset-normalizer       3.5.2
