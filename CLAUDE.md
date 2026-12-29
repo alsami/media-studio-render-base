@@ -15,6 +15,7 @@ The public base image of Media Studio's render job: `ghcr.io/alsami/media-studio
 
 - One commit per change, a change being one thing that can be understood and reverted on its own.
 - Every message starts with a prefix and a colon: `build:`, `ci:`, `docs:`, `feat:`, `fix:`, `chore:`, `refactor:`.
+- **The title of a pull request starts with the same prefixes** (the owner, 29 Dec 2026): the prefix of its main change, for example `docs: the title of a pull request has a prefix`.
 - **Every change goes through a pull request that the owner merges.** Work on a branch, never push to `main`.
 - Rebase onto `main`, never merge `main` into a branch.
 
